@@ -4,7 +4,7 @@
 
 **I build systems that make meaning explicit and actionable, grounded in how people understand the world, express intent, and evaluate the consequences of action.**
 
-[Website](https://zachshallbetter.com) · [Selected work](https://zachshallbetter.com/work) · [Systems & principles](https://zachshallbetter.com/systems) · [Writing](https://zachshallbetter.com/writing)
+[Website](https://zachshallbetter.com) · [Selected work](https://zachshallbetter.com/work) · [Systems & principles](https://zachshallbetter.com/systems) · [Writing](https://zachshallbetter.com/writing) · [LinkedIn](https://linkedin.com/in/zachshallbetter)
 
 **Start here:**
 - **[Creative MCP](https://github.com/zachshallbetter/creative-mcp)** for creative tooling: local MCP servers that connect AI agents to Adobe apps and Blender.
@@ -52,7 +52,7 @@ I'm interested in what changes when software exposes its meaning and structure, 
 - **[Reflective Rust](https://github.com/zachshallbetter/reflective-rust)** — Research and a Rust reference implementation for provenance-aware semantic reflection. The executable workspace implements runtime semantic contracts and graph protocols while keeping proposed compiler reflection distinct from capabilities stable Rust actually provides.
 - **[PYDocs](https://github.com/zachshallbetter/pydocs)** — A deterministic Python documentation-association extractor that normalizes source relationships into a shared transport shape for language-aware tools.
 - **[Semantic Expression System](https://github.com/zachshallbetter/Semantic-Expression-System)** — An architecture for separating interface meaning and behavior from visual expression, with explicit contracts governing what a presentation may transform and what it must preserve. The repository describes this as a specification and qualified implementation candidate.
-- **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** — A renderer-agnostic relational field runtime. Host objects influence a shared field and receive its state back through measurements, events, projections, and feedback. It has a live demo, a published npm core, and an extensive test suite; the API remains pre-1.0.
+- **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** — A renderer-agnostic relational field runtime. Host objects influence a shared field and receive its state back through measurements, events, projections, and feedback. It has a live demo, a published npm core, and an extensive test suite; the API remains pre-1.0. [Habitat](https://zachshallbetter.com/work/habitat) and [Ascent](https://zachshallbetter.com/work/ascent) run on it.
 - **[Text Diff Tool](https://github.com/zachshallbetter/text-diff-tool)** — A working diff interface and API that goes beyond character changes toward semantic comparison, explanations, and impact assessment.
 
 ## Protocols, evidence, and research
@@ -79,7 +79,7 @@ Research and implementation are a feedback loop, not separate phases. I build so
 
 I apply the same discipline to agent-assisted development. I define constraints and sources of truth, create purpose-built workflows, audit the work, and verify results rather than treating plausible output as proof of completion.
 
-My background also includes product and design leadership, teaching, entrepreneurship, and physical production. I took a hardware company from Kickstarter through a roughly $500K seed round and an end-to-end just-in-time manufacturing operation. That experience shaped how I approach software: a prototype is a start; the real test is whether the system works under real constraints.
+My background also includes product and design leadership, teaching, entrepreneurship, and physical production. I took a hardware company from Kickstarter, where 755 backers pledged $99,004 against a $30,000 goal, through a seed round and an end-to-end just-in-time manufacturing operation. That experience shaped how I approach software: a prototype is a start; the real test is whether the system works under real constraints.
 
 ## Companies
 
