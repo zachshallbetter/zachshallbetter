@@ -60,14 +60,14 @@ I'm interested in what changes when software exposes its meaning and structure, 
 A recurring problem in agent systems is the gap between producing an artifact and establishing that it is correct, authorized, or complete. These projects explore different parts of that gap.
 
 - **[Generative Relationship Protocol](https://github.com/zachshallbetter/grp)** — A reference implementation for representing human–AI work as a persistent, branchable graph rather than a disposable linear chat. Typed relationships and context capsules preserve how ideas derive from, branch from, and synthesize with one another.
-- **[Intent and Evidence Project Engine](https://github.com/zachshallbetter/intent-evidence-project-engine)** — A project-agnostic operating protocol for agent-assisted engineering: declared intent, bounded work, explicit authority, empirical evidence, independent evaluation, and evidence-qualified promotion. The implementation includes a conformance validator and tested coordinator behavior.
+- **[Intent and Evidence Project Engine](https://github.com/zachshallbetter/intent-evidence-project-engine)** — A project-agnostic operating protocol for engineering work: declared intent, bounded work, explicit authority, empirical evidence, independent evaluation, and evidence-qualified promotion. The implementation includes a conformance validator and tested coordinator behavior.
 - **[Formal Project Bootstrap](https://github.com/zachshallbetter/formal-project-bootstrap)** — A reusable project substrate for bounded agent autonomy. It makes sources of truth, authority, context, ready work, execution limits, evidence, recovery, and reconciliation explicit. Its governing thesis: autonomy increases as consequential ambiguity decreases.
 - **[Foundations of Computational Interaction](https://github.com/zachshallbetter/foundations-of-computational-interaction)** — An interdisciplinary research program investigating whether interaction can be represented, measured, compared, and modeled more precisely. The repository includes a versioned knowledge corpus, a deterministic C reference substrate for a limited subset, and verification tooling. Empirical advantage remains an open question, not a claimed result.
 - **[Orchestration Studio](https://github.com/zachshallbetter/Orchestration-Studio)** — An evolving operator control-plane project for authoring, validating, launching, and inspecting specialist workflows across a runtime fleet. Its design keeps workflow governance and operator visibility separate from the runtimes that execute work.
 
 ## Shipped tools and production systems
 
-- **[YumYum](https://github.com/zachshallbetter/yumyum)** — A published, style-agnostic animation library for React and vanilla JavaScript.
+- **[YumYum](https://github.com/zachshallbetter/yumyum)** — A style-agnostic animation library for React and vanilla JavaScript.
 - **[Image Inspector](https://github.com/zachshallbetter/Image-Inspector)** — A domain-specific command-line tool for print-and-cut production, extracting practical information from design files such as dimensions, spot colors, layers, and fonts.
 - **[Stateful Elements](https://github.com/zachshallbetter/Stateful-Elements)** — An earlier exploration of putting state and state observation directly on DOM elements.
 - **[Kinect-Node](https://github.com/zachshallbetter/Kinect-Node)** — Real-time Kinect sensor streaming and processing, including synchronized sensor data, skeletal tracking, and multi-sensor distribution.
@@ -77,7 +77,7 @@ A recurring problem in agent systems is the gap between producing an artifact an
 
 Research and implementation are a feedback loop, not separate phases. I build something testable, look closely at where it breaks, and revise both the implementation and the model behind it. The cycle is simple: ship, test, learn, repeat.
 
-I apply the same discipline to agent-assisted development. I define constraints and sources of truth, create purpose-built workflows, audit the work, and verify results rather than treating plausible output as proof of completion.
+I define constraints and sources of truth, create purpose-built workflows, audit the work, and verify results rather than treating plausible output as proof of completion.
 
 My background also includes product and design leadership, teaching, entrepreneurship, and physical production. I took a hardware company from Kickstarter, where 755 backers pledged $99,004 against a $30,000 goal, through a seed round and an end-to-end just-in-time manufacturing operation. That experience shaped how I approach software: a prototype is a start; the real test is whether the system works under real constraints.
 
