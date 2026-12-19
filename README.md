@@ -9,7 +9,7 @@
 **Start here:**
 - **[Creative MCP](https://github.com/zachshallbetter/creative-mcp)** for creative tooling: local MCP servers that connect AI agents to Adobe apps and Blender.
 - **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** for a working runtime: a relational field runtime with a live demo and a published npm core.
-- **[PDP](https://github.com/zachshallbetter/polymorphic-decision-protocol)** for decision research: [release 1.4.1](https://github.com/zachshallbetter/polymorphic-decision-protocol/releases/tag/v1.4.1) carries protocol 1.3.1, a local toolkit and a pre-review preprint.
+- **[Polymorphic Decision Protocol](https://zachshallbetter.com/research/polymorphic-decision-protocol)** — A proposed protocol for using AI panels on uncertain decisions while keeping the final call with a person. [Release 1.4.1](https://github.com/zachshallbetter/polymorphic-decision-protocol/releases/tag/v1.4.1) includes protocol 1.3.1, a local toolkit and a pre-review preprint.
 
 **Upstream contributions:**
 - Rust Clippy: [the `with_capacity_zero` lint](https://github.com/rust-lang/rust-clippy/pull/17192), merged June 2026.
@@ -88,11 +88,12 @@ My background also includes product and design leadership, teaching, entrepreneu
 
 ## Writing and the ideas behind the work
 
-- **[The Last Undo](https://judgmentmachines.com/books/the-last-undo)** — My book.
+- **[The Last Undo](https://judgmentmachines.com/books/the-last-undo)** — My book about recognizing the last point where a mistake is still cheap to reverse.
 - **[Why Interaction Became a Scientific Problem](https://zachshallbetter.com/writing/why-interaction-became-a-scientific-problem)** — Why interaction needs a more precise object of study.
 - **[The Prompt Was Never the Point](https://zachshallbetter.com/writing/behavioral-alignment-in-ai)** — From prompt engineering toward explicit reasoning architecture and governance.
 - **[Living Documentation](https://zachshallbetter.com/writing/living-documentation)** — The input-side contract for generative work.
-- **[Distance from Gray](https://zachshallbetter.com/writing/distance-from-gray)** — The output-side argument for contracts that make probabilistic work dependable.
+- **[Distance from Gray](https://zachshallbetter.com/writing/distance-from-gray)** — What contracts and measurements can establish about AI output before you rely on it.
+- **[Seeded Recall](https://zachshallbetter.com/writing/seeded-recall)** — My method for measuring what language models learn about a person over time.
 - **[All writing](https://zachshallbetter.com/writing)** · [Systems & principles](https://zachshallbetter.com/systems) · [Selected work](https://zachshallbetter.com/work)
 
 Human comprehension is the starting point. Explicit structure is the method. Dependable action is the outcome.
