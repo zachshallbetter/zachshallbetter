@@ -17,7 +17,7 @@ A red swatch can look exactly right on screen and still be wrong at the press. I
 
 ## Products
 
-<a href="https://snackstud.io/"><img src="https://snackstud.io/favicon.svg" alt="" width="22" height="22" align="center"> <strong>Snack Studio</strong></a> makes apps for Mac and iPhone and builds interactive experiences for agencies.
+<img src="https://snackstud.io/favicon.svg" alt="" width="22" height="22" align="center"> <a href="https://snackstud.io/"><strong>Snack Studio</strong></a> makes apps for Mac and iPhone and builds interactive experiences for agencies.
 
 <p>
   <a href="https://filesunwrapped.com"><img align="left" width="44" height="44" src="https://filesunwrapped.com/icon-96.png" alt=""><strong>Peel</strong></a> · Archives in Finder<br>
