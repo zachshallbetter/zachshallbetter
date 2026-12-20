@@ -10,10 +10,10 @@ A red swatch can look exactly right on screen and still be wrong at the press. I
 
 ## Start here
 
-- **[Semantic Core](https://github.com/zachshallbetter/semantic-core)** · A receipt, a warranty, and a repair invoice can all refer to the same dishwasher. This Rust library keeps those links and the evidence behind them even when you move the files.
 - **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** · Explore the [pattern gallery](https://fundamentalengine.com/patterns) to see how interface elements influence each other through a shared field.
-- **[Creative MCP](https://github.com/zachshallbetter/creative-mcp)** · Local tools let an agent work with swatches, layouts, and scenes inside Adobe apps and [Blender](https://github.com/zachshallbetter/blender-mcp-rs). The installer finds your apps, shows the plan, and checks that the servers respond.
+- **[Creative MCP](https://github.com/zachshallbetter/creative-mcp)** · [Adobe MCP](https://github.com/zachshallbetter/adobe-mcp) lets agents move swatches between Illustrator and InDesign. [Blender MCP](https://github.com/zachshallbetter/blender-mcp-rs) lets them inspect a live scene, control the camera, and generate collision hulls.
 - **[ACP Gateway](https://github.com/zachshallbetter/acp-gateway)** · Permission to push one commit to one branch shouldn’t cover the next push. The gateway checks the specific change against policy. The client or a required GitHub check enforces the decision.
+- **[CUDA Compatibility](https://github.com/zachshallbetter/cuda-compatibility)** · My experimental adapter runs selected PyTorch CUDA 13 operations on older NVIDIA GPUs. [Follow a two-layer network on a Maxwell GPU](https://github.com/zachshallbetter/cuda-compatibility/blob/main/examples/sm52-mlp/README.md) and compare each operation’s output with the CPU result.
 
 ## Products
 
@@ -57,6 +57,7 @@ In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for i
 <details>
 <summary><strong>Meaning and representation</strong> · Interfaces, languages, and source code</summary>
 
+- [Semantic Core](https://github.com/zachshallbetter/semantic-core) keeps a receipt, a warranty, and a repair invoice linked to the same dishwasher even when you move the files.
 - [Semantic Expression System](https://github.com/zachshallbetter/semantic-expression-system) specifies what an interface must preserve when its appearance changes.
 - [Reflective Rust](https://github.com/zachshallbetter/reflective-rust) explores what a program can say about its own structure. The repository separates the working runtime from proposed compiler features.
 - [Reflective Index](https://github.com/zachshallbetter/reflective-index) answers “Who calls this function?” in Python and Swift projects and flags calls it couldn’t resolve.
@@ -68,7 +69,6 @@ In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for i
 <summary><strong>Systems and measurement</strong> · Hardware, compression, and automation</summary>
 
 - [BC-250 Platform](https://github.com/zachshallbetter/bc250-platform) distinguishes measurements on a physical board from simulations and findings in source code.
-- [CUDA Compatibility](https://github.com/zachshallbetter/cuda-compatibility) runs selected PyTorch CUDA 13 operations on older NVIDIA GPUs.
 - [Isobar](https://github.com/zachshallbetter/isobar) is a pre-alpha compression testing project. You can run the gzip and Zstandard worker and inspect its fixtures.
 - [Kinect-Node](https://github.com/zachshallbetter/Kinect-Node) streams depth, color, and body data from a Kinect v2 over a WebSocket.
 - [MCP-Tools](https://github.com/zachshallbetter/MCP-Tools) is a local browser inspection toolkit for connecting an action to screenshots, console output, and network activity.
