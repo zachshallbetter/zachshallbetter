@@ -1,8 +1,8 @@
 # Zach Shallbetter
 
-I’m a product and systems engineer, designer, and independent researcher. I run Snack Studio.
+I’m a product and systems engineer, designer, and independent researcher. I run [Snack Studio](https://snackstud.io/) and write about human judgment and AI at [Judgment Machines](https://judgmentmachines.com/). My book in progress is [*The Last Undo*](https://judgmentmachines.com/books/the-last-undo).
 
-[Selected work](https://zachshallbetter.com/work) · [Products](#products) · [Demos](#interaction-and-design) · [Research](#research) · [Open source](#open-source) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/zachshallbetter/)
+[Portfolio](https://zachshallbetter.com) · [Products](#products) · [Demos](#interaction-and-design) · [Research](#research) · [Open source](#open-source) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/zachshallbetter/)
 
 A red swatch can look exactly right on screen and still be wrong at the press. If the printer needs a separate ink, matching the red only gets you halfway there. That’s why [Adobe MCP](https://github.com/zachshallbetter/adobe-mcp/tree/main/packages/suite#tools) preserves spot inks when it copies swatches from Illustrator to InDesign.
 
@@ -17,13 +17,15 @@ A red swatch can look exactly right on screen and still be wrong at the press. I
 
 ## Products
 
-Three of my Mac apps are available through the [Snack Studio Homebrew tap](https://github.com/SnackStudio/homebrew-tap).
+<a href="https://snackstud.io/"><img src="https://snackstud.io/favicon.svg" alt="" width="24" height="24" align="center"></a> **[Snack Studio](https://snackstud.io/)** builds interactive experiences for agencies and makes software of its own. These three Mac apps are available through [Homebrew](https://github.com/SnackStudio/homebrew-tap).
 
 | App | What you can do |
 | --- | --- |
-| [Peel](https://filesunwrapped.com) | Browse an archive like a folder in Finder. Check whether a damaged archive is recoverable before paying for recovery. |
-| [Bento](https://bento.snackstud.io) | Keep one set of rules, skills, and tools in Git. See what Claude Code, Codex, and Antigravity actually loaded. |
-| [Pistachio](https://secretsinashell.com) | Keep secrets in iCloud Keychain and references to them in your project files. |
+| <img src="https://filesunwrapped.com/icon-96.png" width="32" height="32" alt="" align="center"> [Peel](https://filesunwrapped.com) | Browse an archive like a folder in Finder. Check whether a damaged archive is recoverable before paying for recovery. |
+| <img src="https://bento.snackstud.io/apple-touch-icon.png" width="32" height="32" alt="" align="center"> [Bento](https://bento.snackstud.io) | Keep one set of rules, skills, and tools in Git. See what Claude Code, Codex, and Antigravity actually loaded. |
+| <img src="https://secretsinashell.com/apple-touch-icon.png" width="32" height="32" alt="" align="center"> [Pistachio](https://secretsinashell.com) | Keep secrets in iCloud Keychain and references to them in your project files. |
+
+On Monday you open `artwork.zip` and correct a print file. On Thursday another `artwork.zip` arrives. What should Peel do with your edits? [Who owns the second folder?](https://snackstud.io/journal/the-file-inside-the-archive/)
 
 In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for iPhone, your progress through a lesson changes how strongly it attracts particles. The density of the field reflects your exam readiness and study streak. Turn on Reduce Motion and the field switches off.
 
@@ -143,12 +145,31 @@ I’ve taught web design and user experience, and I co-founded [Uxiliary](https:
 
 ## Writing
 
-At [Judgment Machines](https://judgmentmachines.com), I write about the decisions we build into software. My book, [*The Last Undo*](https://judgmentmachines.com/books/the-last-undo), asks how to recognize the last moment a mistake is still cheap to reverse.
+<a href="https://judgmentmachines.com/"><img align="right" width="264" src="https://judgmentmachines.com/og/judgment-machines.png" alt="Judgment Machines — How we know enough to act."></a>
 
-- [Why Interaction Became a Scientific Problem](https://zachshallbetter.com/writing/why-interaction-became-a-scientific-problem) asks what we’re measuring when we study an interaction.
-- [Living Documentation](https://zachshallbetter.com/writing/living-documentation) looks at the information a generative tool needs before it starts.
-- [Distance from Gray](https://zachshallbetter.com/writing/distance-from-gray) asks what a measurement actually establishes.
-- [The Prompt Was Never the Point](https://zachshallbetter.com/writing/behavioral-alignment-in-ai) looks at how agents handle uncertainty and decide when to act.
-- [Seeded Recall](https://zachshallbetter.com/writing/seeded-recall) describes an experiment to measure what language models learn about a person over time.
+An agent has permission to draft an email. Can it send it? At [**Judgment Machines**](https://judgmentmachines.com/), I write about how we decide when we know enough to act. [Try the simulation](https://judgmentmachines.com/instruments/draft-to-send) to see what reaches the outbox when you change the permissions.
 
-[All writing](https://zachshallbetter.com/writing) · [Systems and principles](https://zachshallbetter.com/systems) · [More about me](https://zachshallbetter.com)
+- [A Prototype Is Not a Proof](https://judgmentmachines.com/essays/a-prototype-is-not-a-proof) · What did the demo establish?
+- [The Disappearing Apprenticeship](https://judgmentmachines.com/the-present-tense/the-disappearing-apprenticeship) · What could developers do once the assistant was gone?
+
+<br clear="all">
+
+### The Last Undo
+
+<a href="https://judgmentmachines.com/books/the-last-undo"><img align="left" width="112" src="https://judgmentmachines.com/assets/the-last-undo-front.png" alt="The Last Undo by Zach Shallbetter"></a>
+
+*What Must Be Established Before Consequence* · Manuscript in progress
+
+How do you recognize the last moment a mistake is still cheap to reverse? In the sample, two pilots are about to take off. A few pages later, a bank examiner has to decide whether to pay for goods the bank will never see.
+
+[Read the introduction](https://judgmentmachines.com/books/the-last-undo/read) · [25-page sample (PDF)](https://judgmentmachines.com/assets/the-last-undo-sample-r11b-cover-r6.pdf) · [About the book](https://judgmentmachines.com/books/the-last-undo)
+
+<br clear="all">
+
+### Selected essays
+
+- **Design and materials** · [Why Interaction Became a Scientific Problem](https://zachshallbetter.com/writing/why-interaction-became-a-scientific-problem) · [The Material Is the Contract](https://zachshallbetter.com/writing/the-material-is-the-contract)
+- **Evidence** · [Distance from Gray](https://zachshallbetter.com/writing/distance-from-gray) · [Seeded Recall](https://zachshallbetter.com/writing/seeded-recall)
+- **Working with AI** · [Living Documentation](https://zachshallbetter.com/writing/living-documentation) · [The Prompt Was Never the Point](https://zachshallbetter.com/writing/behavioral-alignment-in-ai)
+
+[All writing](https://zachshallbetter.com/writing) · [Judgment Machines essays](https://judgmentmachines.com/essays) · [Systems and principles](https://zachshallbetter.com/systems) · [Selected work](https://zachshallbetter.com/work)
