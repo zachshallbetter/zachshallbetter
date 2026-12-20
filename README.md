@@ -60,15 +60,21 @@ A red swatch can look exactly right on screen and still be wrong at the press. I
 
 ## Interaction and design
 
-**[Snack UI](https://ui.snackstud.io/)** is the design system for Sticker Snack. Open **Card States** and flip the pizza card over. The back of the card can show product details or ask you to confirm a deletion. [Explore the React components](https://github.com/zachshallbetter/snack-ui).
+<p>
+  <a href="https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm"><img align="left" width="144" src="https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/hero.webp" alt="Watch three ways to peel a pizza sticker"></a>
+  <strong><a href="https://zachshallbetter.com/work/sticker-effects">Sticker Effects</a></strong> · <a href="https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm">Watch three ways to peel a sticker (23s)</a><br>
+  The PNG’s outline sets the cut line. The direction you pull determines how the sticker curls.<br>
+  <strong><a href="https://ui.snackstud.io/">Snack UI</a></strong> · <a href="https://github.com/zachshallbetter/snack-ui">React components</a><br>
+  In <strong>Card States</strong>, flip the pizza card to show product details or confirm a deletion.
+</p>
 
-**[Fundamental Engine Lab](https://fundamentalengine.com/lab)** lets you experiment with the forces behind the motion. Switch from **Attract** to **Swirl** and watch how the particle paths change.
-
-| [Sticker Effects](https://zachshallbetter.com/work/sticker-effects) | [Habitat](https://zachshallbetter.com/work/habitat) |
-| --- | --- |
-| [![A pizza-slice sticker on a product card beside the controls for lift, curl, and shadow](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) | [![A floating garden with flowering plots, drifting pollen, and a heron by the pond](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) |
-| [Watch three ways to peel a sticker · 23s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) | [Watch the garden grow · 30s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) |
-| The edge of a single PNG defines the cut line. The direction you pull determines how the sticker curls. | Flowers attract pollen. The same field helps rabbits steer away from predators. |
+<p>
+  <a href="https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm"><img align="left" width="144" src="https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/hero.webp" alt="Watch a floating garden grow in Habitat"></a>
+  <strong><a href="https://zachshallbetter.com/work/habitat">Habitat</a></strong> · <a href="https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm">Watch the garden grow (30s)</a><br>
+  The same field that draws pollen toward flowers steers rabbits away from predators.<br>
+  <strong><a href="https://fundamentalengine.com/lab">Fundamental Engine Lab</a></strong> · <a href="https://github.com/zachshallbetter/fundamental-engine">Engine source</a><br>
+  Switch from <strong>Attract</strong> to <strong>Swirl</strong> and watch the particle paths bend around the center.
+</p>
 
 ## Research
 
