@@ -2,16 +2,26 @@
 
 I’m a product and systems engineer, designer, and independent researcher. I run Snack Studio.
 
-[Selected work](https://zachshallbetter.com/work) · [Products](#products) · [Research](#research) · [Open source](#open-source) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/zachshallbetter/)
+[Selected work](https://zachshallbetter.com/work) · [Demos](#in-motion) · [Products](#products) · [Research](#research) · [Open source](#open-source) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/zachshallbetter/)
 
 A red swatch can look exactly right on screen and still be wrong at the press. If the printer needs a separate ink, matching the red only gets you halfway there. That’s why [Adobe MCP](https://github.com/zachshallbetter/adobe-mcp/tree/main/packages/suite#tools) preserves spot inks when it copies swatches from Illustrator to InDesign.
 
 **When work moves from one person or tool to another, what has to survive the trip?**
 
+## In motion
+
+| [Habitat](https://zachshallbetter.com/work/habitat) | [Sticker Effects](https://zachshallbetter.com/work/sticker-effects) |
+| --- | --- |
+| [![A floating garden with flowering plots, drifting pollen, and a heron by the pond](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) | [![A pizza-slice sticker on a product card beside the controls for lift, curl, and shadow](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) |
+| [Watch the garden grow · 30s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) | [Watch three ways to peel a sticker · 22s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) |
+| Flowers attract pollen. The same field helps rabbits steer away from predators. | The transparent edge of one PNG defines the cut line. The direction you pull determines how the sticker curls. |
+
+[Try the Fundamental Engine lab](https://fundamentalengine.com/lab) to see the forces in isolation. Switch from **Attract** to **Swirl** and watch how the particle paths change.
+
 ## Start here
 
 - **[Semantic Core](https://github.com/zachshallbetter/semantic-core)** · A receipt, a warranty, and a repair invoice can all refer to the same dishwasher. This Rust library keeps those links and the evidence behind them even when you move the files.
-- **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** · Interface elements influence each other through a shared field. [Try the interactive patterns](https://fundamentalengine.com/patterns), then see how the same idea plays out in a [garden simulation](https://zachshallbetter.com/work/habitat) and an [iPhone study app](https://zachshallbetter.com/work/ascent).
+- **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** · Explore the [pattern gallery](https://fundamentalengine.com/patterns) to see how interface elements influence each other through a shared field.
 - **[Creative MCP](https://github.com/zachshallbetter/creative-mcp)** · Local tools let an agent work with swatches, layouts, and scenes inside Adobe apps and [Blender](https://github.com/zachshallbetter/blender-mcp-rs). The installer finds your apps, shows the plan, and checks that the servers respond.
 - **[ACP Gateway](https://github.com/zachshallbetter/acp-gateway)** · Permission to push one commit to one branch shouldn’t cover the next push. The gateway checks the specific change against policy. The client or a required GitHub check enforces the decision.
 
@@ -32,7 +42,6 @@ In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for i
 
 - [Pretzel](https://zachshallbetter.com/work/pretzel) gives a Mac terminal a separate multiline composer. Its optional local agent waits for review before running a command or changing a file.
 - [Jellybean](https://zachshallbetter.com/work/jellybean) is the interface to a household assistant. [Jar](https://github.com/zachshallbetter/jar) explores running it on a computer in the house.
-- [Image Inspector](https://github.com/zachshallbetter/Image-Inspector) checks design files for spot colors, fonts, and layers before they reach a print-and-cut shop.
 - [Cleanplate](https://zachshallbetter.com/work/cleanplate) keeps rights and provenance with comics artwork so an export can include a record of what it contains.
 
 </details>
@@ -47,7 +56,6 @@ In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for i
 <summary><strong>Meaning and representation</strong> · Interfaces, languages, and source code</summary>
 
 - [Semantic Expression System](https://github.com/zachshallbetter/semantic-expression-system) specifies what an interface must preserve when its appearance changes.
-- [Stateful Elements](https://github.com/zachshallbetter/Stateful-Elements) is an early experiment in keeping state on a DOM element and subscribing to changes.
 - [Reflective Rust](https://github.com/zachshallbetter/reflective-rust) explores what a program can say about its own structure. The repository separates the working runtime from proposed compiler features.
 - [Reflective Index](https://github.com/zachshallbetter/reflective-index) answers “Who calls this function?” in Python and Swift projects and flags calls it couldn’t resolve.
 - [PYDocs](https://github.com/zachshallbetter/pydocs) associates documentation with Python source without importing the code. [Text Diff Tool](https://github.com/zachshallbetter/text-diff-tool) uses one comparison engine across a browser, CLI, and API.
@@ -65,6 +73,14 @@ In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for i
 
 </details>
 
+## Where the motion comes from
+
+In [2013](https://github.com/johnpolacek/superscrollorama/pull/25), I added a `reverse` option to Superscrollorama. I wanted to be able to scroll back up a page without necessarily playing an animation backwards. Moving the scrollbar back and undoing what happened on screen are two different decisions.
+
+In [2024](https://github.com/zachshallbetter/Stateful-Elements/commit/00050964fddc4e68af2cde89f4f4e72370088ada), I built [Stateful Elements](https://github.com/zachshallbetter/Stateful-Elements) to let a DOM element hold its own state and tell other code when it changed.
+
+By [2026](https://github.com/zachshallbetter/fundamental-engine/commit/afcd3f78e3d869248a10d6b8244017c11e477674), I was working on the [Fundamental Engine lab](https://fundamentalengine.com/lab). What happens when the rules for motion live in the space around an object? In Habitat, a flower only has to register as an attractor. The field determines the path of each passing grain of pollen.
+
 ## Experiments
 
 In [Dead Hand Poker](https://zachshallbetter.com/work/dead-hand-poker), I deal you two cards and leave them face down. Before you see your hand, you have to read the table. Who’s betting? From what position? What changed after the last card? At showdown, you get to see how well you read each player.
@@ -72,7 +88,6 @@ In [Dead Hand Poker](https://zachshallbetter.com/work/dead-hand-poker), I deal y
 <details>
 <summary><strong>More experiments</strong> · Motion, simulation, and illustration</summary>
 
-- [Sticker Effects](https://zachshallbetter.com/work/sticker-effects) uses the transparency of a single PNG to shape a curling sticker, its shadow, and its gloss.
 - [CanDo Animator](https://zachshallbetter.com/work/cando-animator) estimates where the joints in a drawing belong, then rigs and animates the figure.
 - [Reflection Madness](https://zachshallbetter.com/work/reflection-madness) gives a learning agent raycast sensors and a marble to steer down a procedural course.
 - [Splatter](https://zachshallbetter.com/work/splatter) draws repeatable ink marks. [YumYum](https://github.com/zachshallbetter/yumyum) takes animated bites out of images and shapes.
@@ -90,7 +105,7 @@ These are a few of my merged contributions to other projects.
 
 ## How I work
 
-Sometimes the reason an agent gets a task wrong is that I designed an interface that hides the information it needs.
+In [2023](https://github.com/zachshallbetter/Image-Inspector/commit/8e34590ff1596477eb2c23716686bfa4eb57d053), I started [Image Inspector](https://github.com/zachshallbetter/Image-Inspector) to check design files for spot colors, fonts, and layers before they reached a print-and-cut shop. With Adobe MCP, I’m on the other side of that handoff. The tool moving the artwork has to preserve the details the shop will check.
 
 Take that red swatch. If I give an agent two images of the artwork and ask whether the transfer worked, it can compare the reds. To check whether the spot ink survived, it needs access to the swatch definitions in both documents.
 
