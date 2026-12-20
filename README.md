@@ -1,99 +1,137 @@
 # Zach Shallbetter
 
-### Product & Systems Engineer
+I’m a product and systems engineer, designer, and independent researcher. I run Snack Studio.
 
-**I build systems that make meaning explicit and actionable, grounded in how people understand the world, express intent, and evaluate the consequences of action.**
+[Selected work](https://zachshallbetter.com/work) · [Products](#products) · [Research](#research) · [Open source](#open-source) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/zachshallbetter/)
 
-[Website](https://zachshallbetter.com) · [Selected work](https://zachshallbetter.com/work) · [Systems & principles](https://zachshallbetter.com/systems) · [Writing](https://zachshallbetter.com/writing) · [LinkedIn](https://linkedin.com/in/zachshallbetter)
+A red swatch can look exactly right on screen and still be wrong at the press. If the printer needs a separate ink, matching the red only gets you halfway there. That’s why [Adobe MCP](https://github.com/zachshallbetter/adobe-mcp/tree/main/packages/suite#tools) preserves spot inks when it copies swatches from Illustrator to InDesign.
 
-**Start here:**
-- **[Creative MCP](https://github.com/zachshallbetter/creative-mcp)** for creative tooling: local MCP servers that connect AI agents to Adobe apps and Blender.
-- **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** for a working runtime: a relational field runtime with a live demo and a published npm core.
-- **[Polymorphic Decision Protocol](https://zachshallbetter.com/research/polymorphic-decision-protocol)** — A proposed protocol for using AI panels on uncertain decisions while keeping the final call with a person. [Release 1.4.1](https://github.com/zachshallbetter/polymorphic-decision-protocol/releases/tag/v1.4.1) includes protocol 1.3.1, a local toolkit and a pre-review preprint.
+**When work moves from one person or tool to another, what has to survive the trip?**
 
-**Upstream contributions:**
-- Rust Clippy: [the `with_capacity_zero` lint](https://github.com/rust-lang/rust-clippy/pull/17192), merged June 2026.
-- Craft libraries: [craft-atomic](https://github.com/storytold/craft-libs/pull/16), crash-safe atomic writes, and [craft-time](https://github.com/storytold/craft-libs/pull/15), an exact media timebase and SMPTE timecode.
+## Start here
 
-The throughline in my work isn't a particular language or framework. It's making the underlying structure of a problem legible, giving it a usable representation, and building systems that can act on it without losing track of human intent, authority, or evidence.
+- **[Semantic Core](https://github.com/zachshallbetter/semantic-core)** · A receipt, a warranty, and a repair invoice can all refer to the same dishwasher. This Rust library keeps those links and the evidence behind them even when you move the files.
+- **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** · Interface elements influence each other through a shared field. [Try the interactive patterns](https://fundamentalengine.com/patterns), then see how the same idea plays out in a [garden simulation](https://zachshallbetter.com/work/habitat) and an [iPhone study app](https://zachshallbetter.com/work/ascent).
+- **[Creative MCP](https://github.com/zachshallbetter/creative-mcp)** · Local tools let an agent work with swatches, layouts, and scenes inside Adobe apps and [Blender](https://github.com/zachshallbetter/blender-mcp-rs). The installer finds your apps, shows the plan, and checks that the servers respond.
+- **[ACP Gateway](https://github.com/zachshallbetter/acp-gateway)** · Permission to push one commit to one branch shouldn’t cover the next push. The gateway checks the specific change against policy. The client or a required GitHub check enforces the decision.
 
-I've followed that problem through interaction design, software architecture, semantic reflection, creative tooling, AI, physical products, and manufacturing for more than twenty years. The breadth comes from following the problem wherever it leads. Some of the work is shipped software. Some is a protocol, a research program, or a reference implementation that tests whether an idea holds up in practice. The connection between them is the interesting part.
+## Products
 
-## From comprehension to dependable action
+Three of my Mac apps are available through the [Snack Studio Homebrew tap](https://github.com/SnackStudio/homebrew-tap).
 
-I think about systems as a relationship between what a person means, what the system understands, what it is allowed to do, and what everyone can verify afterward.
+| App | What you can do |
+| --- | --- |
+| [Peel](https://filesunwrapped.com) | Browse an archive like a folder in Finder. Check whether a damaged archive is recoverable before paying for recovery. |
+| [Bento](https://bento.snackstud.io) | Keep one set of rules, skills, and tools in Git. See what Claude Code, Codex, and Antigravity actually loaded. |
+| [Pistachio](https://secretsinashell.com) | Keep secrets in iCloud Keychain and references to them in your project files. |
 
-```mermaid
-flowchart TB
-    H(["Human"]) --> M["Semantics"]
-    M --> G["Governance"]
-    G --> A(["Action"])
-    A --> V["Validation"]
-    V --> U(["Understanding"])
-    U -.-> F(["learn · revise"])
-    F -.-> M
-```
+In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for iPhone, your progress through a lesson changes how strongly it attracts particles. The density of the field reflects your exam readiness and study streak. Turn on Reduce Motion and the field switches off.
 
-The goal is not to make people adapt to hidden system behavior. It is to make meaning and constraints explicit enough that people and machines can reason about them, act on them, and understand the consequences.
+<details>
+<summary><strong>More from the studio</strong> · Terminals, household computing, and creative tools</summary>
 
-An agent's failure to understand a system is not always a model failure. Sometimes it is a system-design failure. Hidden state, ambiguous controls, missing context, and absent feedback can make the right action difficult to identify and the outcome difficult to verify.
+- [Pretzel](https://zachshallbetter.com/work/pretzel) gives a Mac terminal a separate multiline composer. Its optional local agent waits for review before running a command or changing a file.
+- [Jellybean](https://zachshallbetter.com/work/jellybean) is the interface to a household assistant. [Jar](https://github.com/zachshallbetter/jar) explores running it on a computer in the house.
+- [Image Inspector](https://github.com/zachshallbetter/Image-Inspector) checks design files for spot colors, fonts, and layers before they reach a print-and-cut shop.
+- [Cleanplate](https://zachshallbetter.com/work/cleanplate) keeps rights and provenance with comics artwork so an export can include a record of what it contains.
 
-## Computer use and agent interfaces
+</details>
 
-- **[Adobe MCP](https://github.com/zachshallbetter/adobe-mcp)** — Published MCP servers for InDesign, Illustrator, Photoshop, and After Effects. They expose real creative-document workflows so agents can operate on documents, structure, typography, effects, and exports, not just imitate a person clicking around.
-- **[MCP-Tools](https://github.com/zachshallbetter/MCP-Tools)** — Browser automation and inspection built around WebDriver BiDi, with network interception, request and console monitoring, screenshots, element interaction, and Lighthouse-based analysis. Useful computer use needs observability: not only the action, but evidence of what happened and why.
-- **[Blender MCP in Rust](https://github.com/zachshallbetter/blender-mcp-rs)** — An exploration of semantic tooling and spatial interaction for agents working with Blender.
+## Research
 
-## Semantic systems and reflection
+**What counts as an interaction?** In [Foundations of Computational Interaction](https://github.com/zachshallbetter/foundations-of-computational-interaction), I’m investigating whether we can describe and measure interactions precisely enough to compare them across systems. A C implementation exercises a small part of the model. Whether the model improves prediction is an open question.
 
-I'm interested in what changes when software exposes its meaning and structure, instead of making every tool infer them from text, pixels, or convention.
+**What counts as agreement?** Three models can give the same answer because they all read the same source. My [Polymorphic Decision Protocol](https://github.com/zachshallbetter/polymorphic-decision-protocol) proposes a way to account for that overlap while leaving the decision with a person. The [toolkit and preprint](https://github.com/zachshallbetter/polymorphic-decision-protocol/releases/tag/v1.4.1) are available for review. The method still needs empirical validation.
 
-- **[Reflective Index](https://github.com/zachshallbetter/reflective-index)** — A local semantic index of Python and Swift codebases, exposed through MCP. Agents can inspect symbols, navigate call relationships, and request bounded code slices. Unresolved relationships are reported rather than guessed; incomplete knowledge stays visible.
-- **[Reflective Rust](https://github.com/zachshallbetter/reflective-rust)** — Research and a Rust reference implementation for provenance-aware semantic reflection. The executable workspace implements runtime semantic contracts and graph protocols while keeping proposed compiler reflection distinct from capabilities stable Rust actually provides.
-- **[PYDocs](https://github.com/zachshallbetter/pydocs)** — A deterministic Python documentation-association extractor that normalizes source relationships into a shared transport shape for language-aware tools.
-- **[Semantic Expression System](https://github.com/zachshallbetter/Semantic-Expression-System)** — An architecture for separating interface meaning and behavior from visual expression, with explicit contracts governing what a presentation may transform and what it must preserve. The repository describes this as a specification and qualified implementation candidate.
-- **[Fundamental Engine](https://github.com/zachshallbetter/fundamental-engine)** — A renderer-agnostic relational field runtime. Host objects influence a shared field and receive its state back through measurements, events, projections, and feedback. It has a live demo, a published npm core, and an extensive test suite; the API remains pre-1.0. [Habitat](https://zachshallbetter.com/work/habitat) and [Ascent](https://zachshallbetter.com/work/ascent) run on it.
-- **[Text Diff Tool](https://github.com/zachshallbetter/text-diff-tool)** — A working diff interface and API that goes beyond character changes toward semantic comparison, explanations, and impact assessment.
+<details>
+<summary><strong>Meaning and representation</strong> · Interfaces, languages, and source code</summary>
 
-## Protocols, evidence, and research
+- [Semantic Expression System](https://github.com/zachshallbetter/semantic-expression-system) specifies what an interface must preserve when its appearance changes.
+- [Stateful Elements](https://github.com/zachshallbetter/Stateful-Elements) is an early experiment in keeping state on a DOM element and subscribing to changes.
+- [Reflective Rust](https://github.com/zachshallbetter/reflective-rust) explores what a program can say about its own structure. The repository separates the working runtime from proposed compiler features.
+- [Reflective Index](https://github.com/zachshallbetter/reflective-index) answers “Who calls this function?” in Python and Swift projects and flags calls it couldn’t resolve.
+- [PYDocs](https://github.com/zachshallbetter/pydocs) associates documentation with Python source without importing the code. [Text Diff Tool](https://github.com/zachshallbetter/text-diff-tool) uses one comparison engine across a browser, CLI, and API.
 
-A recurring problem in agent systems is the gap between producing an artifact and establishing that it is correct, authorized, or complete. These projects explore different parts of that gap.
+</details>
 
-- **[Generative Relationship Protocol](https://github.com/zachshallbetter/grp)** — A reference implementation for representing human–AI work as a persistent, branchable graph rather than a disposable linear chat. Typed relationships and context capsules preserve how ideas derive from, branch from, and synthesize with one another.
-- **[Intent and Evidence Project Engine](https://github.com/zachshallbetter/intent-evidence-project-engine)** — A project-agnostic operating protocol for engineering work: declared intent, bounded work, explicit authority, empirical evidence, independent evaluation, and evidence-qualified promotion. The implementation includes a conformance validator and tested coordinator behavior.
-- **[Formal Project Bootstrap](https://github.com/zachshallbetter/formal-project-bootstrap)** — A reusable project substrate for bounded agent autonomy. It makes sources of truth, authority, context, ready work, execution limits, evidence, recovery, and reconciliation explicit. Its governing thesis: autonomy increases as consequential ambiguity decreases.
-- **[Foundations of Computational Interaction](https://github.com/zachshallbetter/foundations-of-computational-interaction)** — An interdisciplinary research program investigating whether interaction can be represented, measured, compared, and modeled more precisely. The repository includes a versioned knowledge corpus, a deterministic C reference substrate for a limited subset, and verification tooling. Empirical advantage remains an open question, not a claimed result.
-- **[Orchestration Studio](https://github.com/zachshallbetter/Orchestration-Studio)** — An evolving operator control-plane project for authoring, validating, launching, and inspecting specialist workflows across a runtime fleet. Its design keeps workflow governance and operator visibility separate from the runtimes that execute work.
+<details>
+<summary><strong>Systems and measurement</strong> · Hardware, compression, and automation</summary>
 
-## Shipped tools and production systems
+- [BC-250 Platform](https://github.com/zachshallbetter/bc250-platform) distinguishes measurements on a physical board from simulations and findings in source code.
+- [CUDA Compatibility](https://github.com/zachshallbetter/cuda-compatibility) runs selected PyTorch CUDA 13 operations on older NVIDIA GPUs.
+- [Isobar](https://github.com/zachshallbetter/isobar) is a pre-alpha compression testing project. You can run the gzip and Zstandard worker and inspect its fixtures.
+- [Kinect-Node](https://github.com/zachshallbetter/Kinect-Node) streams depth, color, and body data from a Kinect v2 over a WebSocket.
+- [MCP-Tools](https://github.com/zachshallbetter/MCP-Tools) is a local browser inspection toolkit for connecting an action to screenshots, console output, and network activity.
 
-- **[YumYum](https://github.com/zachshallbetter/yumyum)** — A style-agnostic animation library for React and vanilla JavaScript.
-- **[Image Inspector](https://github.com/zachshallbetter/Image-Inspector)** — A domain-specific command-line tool for print-and-cut production, extracting practical information from design files such as dimensions, spot colors, layers, and fonts.
-- **[Stateful Elements](https://github.com/zachshallbetter/Stateful-Elements)** — An earlier exploration of putting state and state observation directly on DOM elements.
-- **[Kinect-Node](https://github.com/zachshallbetter/Kinect-Node)** — Real-time Kinect sensor streaming and processing, including synchronized sensor data, skeletal tracking, and multi-sensor distribution.
-- **[Ascent](https://zachshallbetter.com/work)** — A native SwiftUI learning app built around deriving readiness and progress from behavior rather than asking users to configure everything up front.
+</details>
+
+## Experiments
+
+In [Dead Hand Poker](https://zachshallbetter.com/work/dead-hand-poker), I deal you two cards and leave them face down. Before you see your hand, you have to read the table. Who’s betting? From what position? What changed after the last card? At showdown, you get to see how well you read each player.
+
+<details>
+<summary><strong>More experiments</strong> · Motion, simulation, and illustration</summary>
+
+- [Sticker Effects](https://zachshallbetter.com/work/sticker-effects) uses the transparency of a single PNG to shape a curling sticker, its shadow, and its gloss.
+- [CanDo Animator](https://zachshallbetter.com/work/cando-animator) estimates where the joints in a drawing belong, then rigs and animates the figure.
+- [Reflection Madness](https://zachshallbetter.com/work/reflection-madness) gives a learning agent raycast sensors and a marble to steer down a procedural course.
+- [Splatter](https://zachshallbetter.com/work/splatter) draws repeatable ink marks. [YumYum](https://github.com/zachshallbetter/yumyum) takes animated bites out of images and shapes.
+- [Procedural Towers](https://github.com/zachshallbetter/procedural-towers) builds towers from shapes, materials, and decorations that vary with the environment.
+
+</details>
+
+## Open source
+
+These are a few of my merged contributions to other projects.
+
+- **Rust Clippy** · [Suggest `new()` in place of `with_capacity(0)`](https://github.com/rust-lang/rust-clippy/pull/17192)
+- **Google Labs** · [Distinguish intentional omissions from missing design tokens](https://github.com/google-labs-code/design.md/pull/155) and [generate a `SITE.md` for Stitch](https://github.com/google-labs-code/stitch-skills/pull/91)
+- **Craft** · [Crash-safe document replacement](https://github.com/storytold/craft-libs/pull/16) and [exact media timing and SMPTE timecode](https://github.com/storytold/craft-libs/pull/15)
 
 ## How I work
 
-Research and implementation are a feedback loop, not separate phases. I build something testable, look closely at where it breaks, and revise both the implementation and the model behind it. The cycle is simple: ship, test, learn, repeat.
+Sometimes the reason an agent gets a task wrong is that I designed an interface that hides the information it needs.
 
-I define constraints and sources of truth, create purpose-built workflows, audit the work, and verify results rather than treating plausible output as proof of completion.
+Take that red swatch. If I give an agent two images of the artwork and ask whether the transfer worked, it can compare the reds. To check whether the spot ink survived, it needs access to the swatch definitions in both documents.
 
-My background also includes product and design leadership, teaching, entrepreneurship, and physical production. I took a hardware company from Kickstarter, where 755 backers pledged $99,004 against a $30,000 goal, through a seed round and an end-to-end just-in-time manufacturing operation. That experience shaped how I approach software: a prototype is a start; the real test is whether the system works under real constraints.
+<details>
+<summary><strong>How I check a handoff</strong> · From intent to evidence</summary>
 
-## Companies
+```mermaid
+flowchart TD
+    A["What did the person ask for?"] --> B["What must stay true?"]
+    B --> C{"Is this action authorized?"}
+    C -->|No| D["Stop and clarify"]
+    D --> A
+    C -->|Yes| E["Make the change"]
+    E --> F["Inspect the result"]
+    B --> G{"Does the evidence meet the requirement?"}
+    F --> G
+    G -->|No| H["Revise the work or the assumption"]
+    H --> B
+    G -->|Yes| I["Record what was verified"]
+```
 
-- **Snack Studio** — My independent product and engineering practice, building original and client systems end to end across applied AI, software systems, computational interaction, developer tooling, and product development.
-- **[Judgment Machines](https://judgmentmachines.com)** — Writing and research on AI, judgment, and the systems we build around consequential decisions, including my book *The Last Undo*.
+The [Intent and Evidence Project Engine](https://github.com/zachshallbetter/intent-evidence-project-engine) applies these checks to engineering work. It records what was requested, which work was authorized, what was checked, and what still blocks promotion.
 
-## Writing and the ideas behind the work
+</details>
 
-- **[The Last Undo](https://judgmentmachines.com/books/the-last-undo)** — My book about recognizing the last point where a mistake is still cheap to reverse.
-- **[Why Interaction Became a Scientific Problem](https://zachshallbetter.com/writing/why-interaction-became-a-scientific-problem)** — Why interaction needs a more precise object of study.
-- **[The Prompt Was Never the Point](https://zachshallbetter.com/writing/behavioral-alignment-in-ai)** — From prompt engineering toward explicit reasoning architecture and governance.
-- **[Living Documentation](https://zachshallbetter.com/writing/living-documentation)** — The input-side contract for generative work.
-- **[Distance from Gray](https://zachshallbetter.com/writing/distance-from-gray)** — What contracts and measurements can establish about AI output before you rely on it.
-- **[Seeded Recall](https://zachshallbetter.com/writing/seeded-recall)** — My method for measuring what language models learn about a person over time.
-- **[All writing](https://zachshallbetter.com/writing)** · [Systems & principles](https://zachshallbetter.com/systems) · [Selected work](https://zachshallbetter.com/work)
+## Studios and the shop floor
 
-Human comprehension is the starting point. Explicit structure is the method. Dependable action is the outcome.
+I co-founded [Cursed Crypt](https://zachshallbetter.com/work/cursed-crypt), where we made magnetic steel tiles for tabletop games. [755 backers pledged $99,004](https://www.backerkit.com/projects/cursedcrypt/mimics-grid) for Mimic’s Grid. I developed the write-on coating and set up the manufacturing workflow.
+
+The steel could take the heat needed to cure the finish. The magnets couldn’t. [That decided the order of operations.](https://zachshallbetter.com/writing/the-material-is-the-contract)
+
+I’ve taught web design and user experience, and I co-founded [Uxiliary](https://zachshallbetter.com/work/uxiliary), a design and engineering studio in Spokane. My work with other teams includes [SWAIA’s artist directory and marketplace](https://zachshallbetter.com/work/swaia), [video production prototypes](https://zachshallbetter.com/work/ai-video), and [front-end and CMS work for national campaigns](https://zachshallbetter.com/work/enterprise).
+
+## Writing
+
+At [Judgment Machines](https://judgmentmachines.com), I write about the decisions we build into software. My book, [*The Last Undo*](https://judgmentmachines.com/books/the-last-undo), asks how to recognize the last moment a mistake is still cheap to reverse.
+
+- [Why Interaction Became a Scientific Problem](https://zachshallbetter.com/writing/why-interaction-became-a-scientific-problem) asks what we’re measuring when we study an interaction.
+- [Living Documentation](https://zachshallbetter.com/writing/living-documentation) looks at the information a generative tool needs before it starts.
+- [Distance from Gray](https://zachshallbetter.com/writing/distance-from-gray) asks what a measurement actually establishes.
+- [The Prompt Was Never the Point](https://zachshallbetter.com/writing/behavioral-alignment-in-ai) looks at how agents handle uncertainty and decide when to act.
+- [Seeded Recall](https://zachshallbetter.com/writing/seeded-recall) describes an experiment to measure what language models learn about a person over time.
+
+[All writing](https://zachshallbetter.com/writing) · [Systems and principles](https://zachshallbetter.com/systems) · [More about me](https://zachshallbetter.com)
