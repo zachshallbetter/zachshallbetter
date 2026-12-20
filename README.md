@@ -17,17 +17,37 @@ A red swatch can look exactly right on screen and still be wrong at the press. I
 
 ## Products
 
-<a href="https://snackstud.io/"><img src="https://snackstud.io/favicon.svg" alt="" width="24" height="24" align="center"></a> **[Snack Studio](https://snackstud.io/)** builds interactive experiences for agencies and makes software of its own. These three Mac apps are available through [Homebrew](https://github.com/SnackStudio/homebrew-tap).
+<a href="https://snackstud.io/"><img src="https://snackstud.io/favicon.svg" alt="" width="22" height="22" align="center"> <strong>Snack Studio</strong></a> makes apps for Mac and iPhone and builds interactive experiences for agencies.
 
-| App | What you can do |
-| --- | --- |
-| <img src="https://filesunwrapped.com/icon-96.png" width="32" height="32" alt="" align="center"> [Peel](https://filesunwrapped.com) | Browse an archive like a folder in Finder. Check whether a damaged archive is recoverable before paying for recovery. |
-| <img src="https://bento.snackstud.io/apple-touch-icon.png" width="32" height="32" alt="" align="center"> [Bento](https://bento.snackstud.io) | Keep one set of rules, skills, and tools in Git. See what Claude Code, Codex, and Antigravity actually loaded. |
-| <img src="https://secretsinashell.com/apple-touch-icon.png" width="32" height="32" alt="" align="center"> [Pistachio](https://secretsinashell.com) | Keep secrets in iCloud Keychain and references to them in your project files. |
+<p>
+  <a href="https://filesunwrapped.com"><img align="left" width="44" height="44" src="https://filesunwrapped.com/icon-96.png" alt=""><strong>Peel</strong></a> · Archives in Finder<br>
+  Browse archives like folders and check whether a damaged archive can be recovered.
+</p>
 
-On Monday you open `artwork.zip` and correct a print file. On Thursday another `artwork.zip` arrives. What should Peel do with your edits? [Who owns the second folder?](https://snackstud.io/journal/the-file-inside-the-archive/)
+<p>
+  <a href="https://bento.snackstud.io"><img align="left" width="44" height="44" src="https://bento.snackstud.io/apple-touch-icon.png" alt=""><strong>Bento</strong></a> · Coding agent setup<br>
+  Keep rules, skills, and tools in Git. See what Claude Code, Codex, and Antigravity actually loaded.
+</p>
 
-In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for iPhone, your progress through a lesson changes how strongly it attracts particles. The density of the field reflects your exam readiness and study streak. Turn on Reduce Motion and the field switches off.
+<p>
+  <a href="https://secretsinashell.com"><img align="left" width="44" height="44" src="https://secretsinashell.com/apple-touch-icon.png" alt=""><strong>Pistachio</strong></a> · Secrets management<br>
+  Store secrets in iCloud Keychain and keep only references in your project files.
+</p>
+
+<p>
+  <a href="https://ascent.guide/"><img align="left" width="44" height="44" src="https://ascent.guide/icon.png" alt=""><strong>Ascent</strong></a> · CAPM exam prep for iPhone<br>
+  Practice with short lessons that adapt to your answers and see where to focus next.
+</p>
+
+[Install the Mac apps with Homebrew](https://github.com/SnackStudio/homebrew-tap) · [Get Ascent on the App Store](https://apps.apple.com/us/app/ascent-capm-exam-prep/id6783151738)
+
+<details>
+<summary><strong>Design notes</strong> · Handling edits in Peel and showing progress in Ascent</summary>
+
+- **Peel** · On Monday you open `artwork.zip` and correct a print file. On Thursday another `artwork.zip` arrives. What should happen to your edits? [Who owns the second folder?](https://snackstud.io/journal/the-file-inside-the-archive/)
+- **Ascent** · Your progress through a lesson changes how strongly it attracts particles. The density of the field reflects your exam readiness and study streak. Turn on Reduce Motion and the field switches off. [Read the Ascent case study](https://zachshallbetter.com/work/ascent)
+
+</details>
 
 <details>
 <summary><strong>More from the studio</strong> · Terminals, household computing, and creative tools</summary>
