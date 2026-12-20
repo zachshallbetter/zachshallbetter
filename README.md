@@ -2,21 +2,11 @@
 
 I’m a product and systems engineer, designer, and independent researcher. I run Snack Studio.
 
-[Selected work](https://zachshallbetter.com/work) · [Demos](#in-motion) · [Products](#products) · [Research](#research) · [Open source](#open-source) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/zachshallbetter/)
+[Selected work](https://zachshallbetter.com/work) · [Products](#products) · [Demos](#interaction-and-design) · [Research](#research) · [Open source](#open-source) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/zachshallbetter/)
 
 A red swatch can look exactly right on screen and still be wrong at the press. If the printer needs a separate ink, matching the red only gets you halfway there. That’s why [Adobe MCP](https://github.com/zachshallbetter/adobe-mcp/tree/main/packages/suite#tools) preserves spot inks when it copies swatches from Illustrator to InDesign.
 
 **When work moves from one person or tool to another, what has to survive the trip?**
-
-## In motion
-
-| [Habitat](https://zachshallbetter.com/work/habitat) | [Sticker Effects](https://zachshallbetter.com/work/sticker-effects) |
-| --- | --- |
-| [![A floating garden with flowering plots, drifting pollen, and a heron by the pond](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) | [![A pizza-slice sticker on a product card beside the controls for lift, curl, and shadow](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) |
-| [Watch the garden grow · 30s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) | [Watch three ways to peel a sticker · 22s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) |
-| Flowers attract pollen. The same field helps rabbits steer away from predators. | The transparent edge of one PNG defines the cut line. The direction you pull determines how the sticker curls. |
-
-[Try the Fundamental Engine lab](https://fundamentalengine.com/lab) to see the forces in isolation. Switch from **Attract** to **Swirl** and watch how the particle paths change.
 
 ## Start here
 
@@ -46,6 +36,18 @@ In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for i
 
 </details>
 
+## Interaction and design
+
+**[Snack UI](https://ui.snackstud.io/)** is the design system for Sticker Snack. Open **Card States** and flip the pizza card over. The back of the card can show product details or ask you to confirm a deletion. [Explore the React components](https://github.com/zachshallbetter/snack-ui).
+
+**[Fundamental Engine Lab](https://fundamentalengine.com/lab)** lets you experiment with the forces behind the motion. Switch from **Attract** to **Swirl** and watch how the particle paths change.
+
+| [Sticker Effects](https://zachshallbetter.com/work/sticker-effects) | [Habitat](https://zachshallbetter.com/work/habitat) |
+| --- | --- |
+| [![A pizza-slice sticker on a product card beside the controls for lift, curl, and shadow](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) | [![A floating garden with flowering plots, drifting pollen, and a heron by the pond](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/hero.webp)](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) |
+| [Watch three ways to peel a sticker · 23s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/sticker-effects/demo-0010fcfc0d.webm) | [Watch the garden grow · 30s](https://iqscb8r7qx1brxma.public.blob.vercel-storage.com/media/articles/habitat/demo-700df3c620.webm) |
+| The edge of a single PNG defines the cut line. The direction you pull determines how the sticker curls. | Flowers attract pollen. The same field helps rabbits steer away from predators. |
+
 ## Research
 
 **What counts as an interaction?** In [Foundations of Computational Interaction](https://github.com/zachshallbetter/foundations-of-computational-interaction), I’m investigating whether we can describe and measure interactions precisely enough to compare them across systems. A C implementation exercises a small part of the model. Whether the model improves prediction is an open question.
@@ -73,14 +75,6 @@ In [Ascent](https://zachshallbetter.com/work/ascent), a CAPM exam prep app for i
 
 </details>
 
-## Where the motion comes from
-
-In [2013](https://github.com/johnpolacek/superscrollorama/pull/25), I added a `reverse` option to Superscrollorama. I wanted to be able to scroll back up a page without necessarily playing an animation backwards. Moving the scrollbar back and undoing what happened on screen are two different decisions.
-
-In [2024](https://github.com/zachshallbetter/Stateful-Elements/commit/00050964fddc4e68af2cde89f4f4e72370088ada), I built [Stateful Elements](https://github.com/zachshallbetter/Stateful-Elements) to let a DOM element hold its own state and tell other code when it changed.
-
-By [2026](https://github.com/zachshallbetter/fundamental-engine/commit/afcd3f78e3d869248a10d6b8244017c11e477674), I was working on the [Fundamental Engine lab](https://fundamentalengine.com/lab). What happens when the rules for motion live in the space around an object? In Habitat, a flower only has to register as an attractor. The field determines the path of each passing grain of pollen.
-
 ## Experiments
 
 In [Dead Hand Poker](https://zachshallbetter.com/work/dead-hand-poker), I deal you two cards and leave them face down. Before you see your hand, you have to read the table. Who’s betting? From what position? What changed after the last card? At showdown, you get to see how well you read each player.
@@ -94,6 +88,14 @@ In [Dead Hand Poker](https://zachshallbetter.com/work/dead-hand-poker), I deal y
 - [Procedural Towers](https://github.com/zachshallbetter/procedural-towers) builds towers from shapes, materials, and decorations that vary with the environment.
 
 </details>
+
+## Where the motion comes from
+
+In [2013](https://github.com/johnpolacek/superscrollorama/pull/25), I added a `reverse` option to Superscrollorama. I wanted to be able to scroll back up a page without necessarily playing an animation backwards. Moving the scrollbar back and undoing what happened on screen are two different decisions.
+
+In [2024](https://github.com/zachshallbetter/Stateful-Elements/commit/00050964fddc4e68af2cde89f4f4e72370088ada), I built [Stateful Elements](https://github.com/zachshallbetter/Stateful-Elements) to let a DOM element hold its own state and tell other code when it changed.
+
+By [2026](https://github.com/zachshallbetter/fundamental-engine/commit/afcd3f78e3d869248a10d6b8244017c11e477674), I was working on the [Fundamental Engine lab](https://fundamentalengine.com/lab). What happens when the rules for motion live in the space around an object? In Habitat, a flower only has to register as an attractor. The field determines the path of each passing grain of pollen.
 
 ## Open source
 
